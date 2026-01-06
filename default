@@ -1,0 +1,30 @@
+# defaults for Jenkins automation server
+# sourced by /etc/init.d/jenkins
+
+# port Jenkins will listen on
+HTTP_PORT=9090
+
+# arguments for Java VM
+JAVA_ARGS="-Djava.awt.headless=true"
+
+# location of Jenkins home directory
+JENKINS_HOME=/var/lib/jenkins
+
+# location of PID file
+JENKINS_PIDFILE=/var/run/jenkins/jenkins.pid
+
+# user and group Jenkins runs as
+JENKINS_USER=jenkins
+JENKINS_GROUP=jenkins
+
+# additional Jenkins options (uncomment and edit if needed)
+# JENKINS_ARGS="--prefix=/jenkins"
+
+# location of Java executable
+JAVA=/usr/bin/java
+
+# default Java memory options
+JAVA_MEM="-Xms512m -Xmx1024m"
+
+# Uncomment to set locale
+# LANG=en_US.UTF-8
